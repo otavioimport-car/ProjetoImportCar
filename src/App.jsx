@@ -9,7 +9,10 @@ import ProductsCarousel from "./components/ProductsCarousel";
 export default function App() {
   return (
     <div className="bg-black text-white font-sans">
-      <Navbar />
+      <nav>
+        <Navbar />
+      </nav>
+      
       <main>
         <Hero />
         <About />
@@ -17,7 +20,10 @@ export default function App() {
         <Differentials />
         <Chatbot />
       </main>
-      <Footer />
+
+      <footer>
+        <Footer />
+      </footer>
     </div>
   );
 }

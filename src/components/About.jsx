@@ -14,7 +14,7 @@ export default function About() {
           Cada peça é testada e certificada para garantir total segurança e confiabilidade.
         </p>
       </div>
-      <img src="/electric-car.png" alt="Carro elétrico" className="max-w-md drop-shadow-xl" />
+      <img src="/bg_main.jpg" alt="Carro elétrico" className="max-w-md drop-shadow-xl" />
     </section>
   );
 }

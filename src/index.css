@@ -14,7 +14,7 @@ main{
 
 body {
   @apply bg-black text-white;
-  background-image: url('./bg-main.jpg');
+  background-image: url('/bg_main.jpg');
   background-size: cover;
   background-position: center top;
   background-attachment: fixed;
@@ -26,9 +26,9 @@ img {
   width: -webkit-fit-content;
   width: -moz-fit-content;
   width: fit-content;
-  height: auto;
+  height: 20%;
   max-width: 100%;
-  object-fit: contain;
+  object-fit: cover;
 }
 
 section{
@@ -37,6 +37,19 @@ section{
 
 html {
   scroll-behavior: smooth;
+}
+
+/* Estilos do Swiper */
+.swiper-button-next, .swiper-button-prev {
+  color: red;
+}
+
+.swiper-pagination-bullet {
+  background-color: #ccc;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: red;
 }
 
 
